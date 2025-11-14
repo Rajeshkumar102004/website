@@ -1,0 +1,395 @@
+:root {
+    --facebook-blue: #1877f2;
+    --light-gray-bg: #f0f2f5;
+    --border-color: #dddfe2;
+    --text-color: #050505;
+    --sidebar-width: 280px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--light-gray-bg);
+    color: var(--text-color);
+}
+img{
+    width: 40px;
+}
+.container{
+    padding: 15px 20px;
+    display: flex;
+    justify-content: center;
+    position:sticky;
+    background-color: white;
+    z-index:100;
+    box-shadow: 0 5px 8px -9px rgba(0, 0, 0, 0.75);
+    top:0;
+    
+
+}
+
+
+
+.container_left{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.container_input{
+    display: flex;
+    align-items: center;
+    background-color:#eff2f5;
+    padding: 10px;
+    margin-left:10px;
+    border-radius: 999px;
+
+}
+.container_input input{
+    border: none;
+    background-color: transparent;
+    outline: none;
+}
+.container_middle{
+    display: flex;
+     flex: 3; 
+    justify-content: center;
+}
+ .container_option .material-symbols-outlined{
+    font-size: xx-large;
+    color: gray;
+}
+.container_option:hover  .material-symbols-outlined{
+    color:#2e81f4;
+    
+} 
+.container_option{
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+    cursor: pointer;
+}
+.container_option .material-symbols-outlined.active{
+    color: #2e81f4;
+} 
+ .container_option .active{
+    border-bottom: 2px solid #2e81f4;
+} 
+.container_option:hover{
+    background-color: #eff2f5;
+    border-radius: 10px;
+    align-items: center;
+    padding: 0 30px;
+    border-bottom: none;
+}
+.info{
+    display: flex;
+    align-items: center;
+}
+.info h4{
+    margin-left:10px;
+
+}
+.container_right{
+    display: flex;
+    align-items: center;
+}
+.container_right .material-symbols-outlined{
+    color: gray;
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+/* --- Header Placeholder (Top Nav Bar) --- */
+.header-placeholder {
+    width: 100%;
+    height: 56px; /* Typical Facebook header height */
+    background-color: #fff;
+    border-bottom: 1px solid var(--border-color);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+}
+
+.top-nav-content {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    color: var(--facebook-blue);
+    font-size: 32px;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.search-input {
+    background-color: var(--light-gray-bg);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    width: 240px;
+}
+
+.nav-icons {
+    /* Pushes icons to the right, simple text for placeholders */
+    margin-left: auto;
+    display: flex;
+    gap: 20px;
+    color: var(--facebook-blue);
+}
+
+
+/* --- Main Content Layout --- */
+.main-content {
+    display: flex;
+    padding-top: 56px; /* Offset for the fixed header */
+    min-height: calc(100vh - 56px);
+}
+
+/* --- Left Sidebar --- */
+.left-sidebar {
+    width: var(--sidebar-width);
+    position: fixed;
+    top: 56px;
+    left: 0;
+    height: calc(100vh - 56px);
+    background-color: #fff;
+    padding: 16px 8px;
+    overflow-y: auto;
+    border-right: 1px solid var(--border-color);
+}
+h4{
+    font-weight: 600;
+    margin-left: 10px;
+}
+.arrow-placeholder{
+   margin-left: 30px;
+   
+}
+.icon{
+   width: 31px;
+    height: 31px;
+    border-radius: 50%;
+    background-color: #8081836e;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+   
+}
+
+
+.sidebar-title {
+    font-size: 24px;
+    font-weight: bold;
+    padding: 8px 16px 16px;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 8px;
+}
+
+.nav-list {
+    list-style: none;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 16px;
+    border-radius: 8px;
+    margin-bottom: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.nav-item:hover {
+    background-color: var(--light-gray-bg);
+}
+
+.nav-item.active {
+    background-color: #e7f3ff;
+    border-right: 3px solid var(--facebook-blue);
+}
+
+.nav-item a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+    flex-grow: 1;
+}
+
+.icon-placeholder {
+    /* Simple circle placeholder for icons */
+    width: 20px;
+    height: 20px;
+    background-color: var(--facebook-blue);
+    border-radius: 50%;
+    margin-right: 10px;
+    opacity: 0.5;
+}
+
+.arrow-placeholder {
+    color: var(--text-color);
+    font-weight: bold;
+    font-size: 16px;
+}
+
+
+/* --- Friend Requests Container --- */
+.requests-container {
+    margin-left: var(--sidebar-width);
+    padding: 20px;
+    flex-grow: 1;
+}
+
+.requests-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+.requests-header h1 {
+    font-size: 24px;
+}
+
+.see-all {
+    text-decoration: none;
+    color: var(--facebook-blue);
+    font-weight: 500;
+}
+
+/* --- Friend Requests Grid --- */
+.friend-requests-grid {
+    display: grid;
+    /* Adjust for typical view, 4 columns for a wide screen, similar to the image */
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); 
+    gap: 15px;
+}
+
+.request-card {
+    background-color: #fff;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.card-image {
+    width: 100%;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Placeholder Images (using background-color/gradient/simple shapes for variety) */
+.image-1 { background-image: linear-gradient(to bottom right, #5c5c5c, #000); position: relative; }
+.image-1::after { content: '👹'; font-size: 40px; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); }
+
+.image-2 { background-image:url(./usericon.jpg);}
+ 
+.image-3{
+    background-image: url(./danush.webp);
+  
+    
+
+}
+.image-4{
+    background-image: url(./sk.webp);
+    background-color: #3cb371;
+}
+.image-4::after { content: ''; font-size: 30px; position: absolute;top: 50%; left: 50%; transform: translate(-50%, -50%); }
+
+/* Placeholders for the cards below the first row */
+.image-5 { background-color: #ffa500; }
+.image-6 { background-color: #4682b4; }
+.image-7 { background-color: #3cb371; }
+.image-8 { background-color: #800080; }
+
+
+.card-name {
+    padding: 10px 10px 15px;
+    font-weight: bold;
+    text-align: left;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.confirm-btn, .delete-btn {
+    width: 90%;
+    padding: 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 4px auto;
+    transition: background-color 0.2s;
+}
+
+.confirm-btn {
+    background-color: var(--facebook-blue);
+    color: white;
+    border: none;
+}
+
+.confirm-btn:hover {
+    background-color: #166fe5;
+}
+
+.delete-btn {
+    background-color: var(--light-gray-bg);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+}
+
+.delete-btn:hover {
+    background-color: #e4e6eb;
+}
+
+/* Special Card Styling (Clock/Widget look) */
+.special-card .clock-overlay {
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent overlay */
+    height: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.clock-overlay .time {
+    font-size: 48px;
+    font-weight: 300;
+}
+
+.clock-overlay .date {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+/* Styling for the second row placeholders, similar to the image */
+.placeholder-card {
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    padding-bottom: 0; /* No buttons/names on placeholders */
+}
+.placeholder-card .card-image {
+    height: 100%;
+}

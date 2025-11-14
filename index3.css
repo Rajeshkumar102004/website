@@ -1,0 +1,129 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5; /* Light background for the "screen" */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Align menu to the top */
+    padding-top: 50px;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.menu-container {
+    width: 300px; 
+    background-color: #ffffff; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); 
+    padding: 10px 0;
+    color: #050505; 
+   
+} 
+/* --- Profile Section Styling --- */
+.profile-section {
+    display: inline-block;
+    align-items: center;
+    padding: 8px 16px;
+    margin-bottom: 10px;
+   
+}
+
+.profile-avatar {
+    margin-right: 12px;}
+.avatar-placeholder {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #ced0d4; /* Gray color for the placeholder image */
+    /* Little detail for the placeholder, like the image in the picture */
+    background-image: url(./usericon.jpg);
+    background-size: 150%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.profile-name {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* --- See All Profiles Button --- */
+.see-all-profiles-button {
+    width: calc(100% - 32px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 12px;
+    margin: 0 16px 10px 16px;
+     border: none; 
+    border-radius: 6px;
+    background-color: #f0f2f5; /* Light gray background */
+    color: #050505;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.see-all-profiles-button:hover {
+    background-color: rgba(6, 6, 247, 0.877);
+}
+
+
+
+/* --- Separator --- */
+.menu-separator {
+    height: 1px;
+    background-color: #ced0d4;
+    margin: 8px 16px;
+}
+
+/* --- Menu Items Styling --- */
+.menu-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    text-decoration: none;
+    color: #050505;
+    position: relative;
+    cursor: pointer;
+    
+}
+.material-symbols-outlined{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #7c7d806e;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 0;
+ }
+ h4{margin-left: 10px;
+    font-weight: 400;
+
+}
+.menu-item:hover {
+    background-color: #f2f2f2; /* Subtle hover effect */
+}
+/* Arrow Icon for Settings, Help, Display */
+.icon {
+    position: absolute;
+   right: 26px;
+    color:rgba(88, 87, 87, 0.842);
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+
+
+
+
+
